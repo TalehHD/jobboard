@@ -9,7 +9,7 @@ class JobsScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text("Jobs")),
+      appBar: AppBar(title: const Text("İş Elanları")),
       body: ListView.builder(
         // Kaydırılabilir liste [cite: 64, 116]
         itemCount: allJobs.length,

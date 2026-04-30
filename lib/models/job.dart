@@ -5,6 +5,7 @@ class Job {
   final String salary;
   final String description;
   final String schedule;
+  final bool isUrgent;
 
   Job({
     required this.title,
@@ -13,5 +14,6 @@ class Job {
     required this.salary,
     required this.description,
     required this.schedule,
+    required this.isUrgent,
   });
 }

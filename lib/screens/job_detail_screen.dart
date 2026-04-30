@@ -64,14 +64,19 @@ class JobDetailScreen extends StatelessWidget {
               width: double.infinity,
               child: ElevatedButton(
                 style: ElevatedButton.styleFrom(
+                  backgroundColor: Colors.grey, // Düymənin arxa fon rəngi (Boz)
+                  foregroundColor:
+                      Colors.white, // Düymənin üzərindəki yazının rəngi (Ağ)
                   padding: const EdgeInsets.all(16),
                 ),
                 onPressed: () {
                   ScaffoldMessenger.of(context).showSnackBar(
-                    const SnackBar(content: Text("Applied Successfully!")),
+                    const SnackBar(
+                      content: Text("Müraciət uğurla göndərildi!"),
+                    ),
                   );
                 },
-                child: const Text("Apply Now"),
+                child: const Text("İndi müraciət edin"),
               ),
             ),
           ],
